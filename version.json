@@ -1,6 +1,6 @@
 {
-  "versionCode": 5,
-  "versionName": "0.5",
-  "notes": "Pengingat waktu sholat (nyalakan di Atur Naung) dan cari aplikasi cepat.",
-  "sha256": "44fb688bd176e8cd6994f1af5ae81a12aa4df57bf06720116226a5720231f0ca"
+  "versionCode": 6,
+  "versionName": "0.6",
+  "notes": "Titik notifikasi di ikon dan geser ke bawah untuk panel notifikasi.",
+  "sha256": "715368831ed89c947ce44f7a36c85e73daad4ed03ef063d4f89dc10f5a4fd0cd"
 }
