@@ -1,6 +1,6 @@
 {
-  "versionCode": 6,
-  "versionName": "0.6",
-  "notes": "Titik notifikasi di ikon dan geser ke bawah untuk panel notifikasi.",
-  "sha256": "715368831ed89c947ce44f7a36c85e73daad4ed03ef063d4f89dc10f5a4fd0cd"
+  "versionCode": 7,
+  "versionName": "0.7",
+  "notes": "Folder aplikasi, kartu cuaca, kartu sholat lebih kecil.",
+  "sha256": "2046c7377d482d0793b8b663ebccd86d3a64ff8a6df903b630ea1e002c093a3e"
 }
