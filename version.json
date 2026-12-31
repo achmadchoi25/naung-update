@@ -1,6 +1,6 @@
 {
-  "versionCode": 7,
-  "versionName": "0.7",
-  "notes": "Folder aplikasi, kartu cuaca, kartu sholat lebih kecil.",
-  "sha256": "2046c7377d482d0793b8b663ebccd86d3a64ff8a6df903b630ea1e002c093a3e"
+  "versionCode": 8,
+  "versionName": "0.8",
+  "notes": "Jadwal sholat dan cuaca pakai lokasi HP, halaman pengaturan baru, bagian Tugas dihapus.",
+  "sha256": "710e87f0ac9d09f61f2264c3278549091a39143345179a2a3acd62eb24df2e7f"
 }
