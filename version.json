@@ -1,6 +1,6 @@
 {
-  "versionCode": 3,
-  "versionName": "0.3",
-  "notes": "Menu Cek update.",
-  "sha256": "db948494fb49e9e0344ef55c94a4d3966fb063591003d90176723cbd8e6ccaac"
+  "versionCode": 4,
+  "versionName": "0.4",
+  "notes": "Proporsi beranda dirapikan, animasi halus, widget bisa diatur ukuran dan urutannya.",
+  "sha256": "7a2c99a5b83e9ce649490b2ff90629a2faae482227bcf78c247b75c2ef4c9fb0"
 }
