@@ -1,6 +1,6 @@
 {
-  "versionCode": 12,
-  "versionName": "0.12",
-  "notes": "Ketuk 2x beranda untuk mematikan layar.",
-  "sha256": "548d4b2cf467e94b02b97f530f0d175f7f2e13a5f54e4ea48b1bb2d0fbd6c8d7"
+  "versionCode": 13,
+  "versionName": "0.13",
+  "notes": "Ukuran widget bisa ditarik bebas, kelompokkan aplikasi otomatis (bisa dibatalkan).",
+  "sha256": "575cca1582811a484be793597c53a59f3db3b32bec78b80acccd2ecd4b79b565"
 }
