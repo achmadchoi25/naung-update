@@ -1,6 +1,6 @@
 {
-  "versionCode": 9,
-  "versionName": "0.9",
-  "notes": "Menu tahan lama (pintasan, widget, pin), pin aplikasi di beranda, teks panjang berjalan.",
-  "sha256": "8697aff5b64a27700bdca452fbb59ed8aa0eed852520e1a6d77e634a2d87a161"
+  "versionCode": 10,
+  "versionName": "0.10",
+  "notes": "Tombol Perbarui lokasi di pengaturan.",
+  "sha256": "73f6ec39168f80d63464cb10288110e2191199e39c951dc557d47c7cb3830141"
 }
