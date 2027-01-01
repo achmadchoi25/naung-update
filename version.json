@@ -1,6 +1,6 @@
 {
-  "versionCode": 11,
-  "versionName": "0.11",
-  "notes": "Lokasi lebih tepat, kartu sholat lebih ringkas.",
-  "sha256": "8f87627fde95b883b1861b25c69efe161c6555a2fd79c401ef7d2e800bd6536c"
+  "versionCode": 12,
+  "versionName": "0.12",
+  "notes": "Ketuk 2x beranda untuk mematikan layar.",
+  "sha256": "548d4b2cf467e94b02b97f530f0d175f7f2e13a5f54e4ea48b1bb2d0fbd6c8d7"
 }
