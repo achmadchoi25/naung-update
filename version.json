@@ -1,6 +1,6 @@
 {
-  "versionCode": 10,
-  "versionName": "0.10",
-  "notes": "Tombol Perbarui lokasi di pengaturan.",
-  "sha256": "73f6ec39168f80d63464cb10288110e2191199e39c951dc557d47c7cb3830141"
+  "versionCode": 11,
+  "versionName": "0.11",
+  "notes": "Lokasi lebih tepat, kartu sholat lebih ringkas.",
+  "sha256": "8f87627fde95b883b1861b25c69efe161c6555a2fd79c401ef7d2e800bd6536c"
 }
