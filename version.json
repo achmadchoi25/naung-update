@@ -1,6 +1,6 @@
 {
-  "versionCode": 8,
-  "versionName": "0.8",
-  "notes": "Jadwal sholat dan cuaca pakai lokasi HP, halaman pengaturan baru, bagian Tugas dihapus.",
-  "sha256": "710e87f0ac9d09f61f2264c3278549091a39143345179a2a3acd62eb24df2e7f"
+  "versionCode": 9,
+  "versionName": "0.9",
+  "notes": "Menu tahan lama (pintasan, widget, pin), pin aplikasi di beranda, teks panjang berjalan.",
+  "sha256": "8697aff5b64a27700bdca452fbb59ed8aa0eed852520e1a6d77e634a2d87a161"
 }
